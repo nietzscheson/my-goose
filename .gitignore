@@ -1,0 +1,4 @@
+*.bak*
+data/*
+state/*
+githubcopilot/info.json
